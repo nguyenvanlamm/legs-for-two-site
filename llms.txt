@@ -1,0 +1,14 @@
+# Legs for Two
+
+> A puzzle game for iPhone, coming soon to the App Store. You draw one line; it becomes the legs of two chairs walking on two roads at once, and both must reach the supper table.
+
+- 48 suppers in four regions (Lavender Rows, Olive Terraces, Quarry Road, Mistral Hill) and a Daily Supper
+- Each line costs one cane from a limited pile; everything waits while you draw; no timer
+- 24 suppers and the Daily Supper are free. Optional, each bought once: The Far Road ($3.99), 24 more suppers; The Good Chairs ($1.99), four pairs of chairs for looks only
+- No ads, no account, no data collected; plays offline
+
+## Pages
+
+- [Home](https://nguyenvanlamm.github.io/legs-for-two-site/): what the game is, with a small demo to draw on
+- [Support](https://nguyenvanlamm.github.io/legs-for-two-site/support.html): contact, rules, purchases
+- [Privacy](https://nguyenvanlamm.github.io/legs-for-two-site/privacy.html): what stays on the device
